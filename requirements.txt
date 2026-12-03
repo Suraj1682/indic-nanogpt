@@ -1,0 +1,12 @@
+torch>=2.2
+numpy
+sentencepiece
+datasets
+datasketch
+tiktoken
+fastapi
+uvicorn
+pydantic>=2
+matplotlib
+pytest
+httpx

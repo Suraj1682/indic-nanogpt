@@ -1,0 +1,10 @@
+__pycache__/
+*.pyc
+smoke/
+out/
+data/processed/
+tokenizer/out/
+wandb/
+.pytest_cache/
+*.pt
+*.bin
